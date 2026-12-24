@@ -11,7 +11,8 @@ return [
     | You can configure the API endpoint for production or test environments
     |
     */
-    'api_url' => env('SATIM_API_URL', 'https://test.satim.dz/payment/rest'),
+
+    'api_url' => env('SATIM_API_URL', 'https://test2.satim.dz/payment/rest'),
 
     /*
     |--------------------------------------------------------------------------
@@ -22,6 +23,7 @@ return [
     | To get a username, visit: https://cibweb.dz/fr/
     |
     */
+
     'username' => env('SATIM_USERNAME'),
 
     /*
@@ -33,6 +35,7 @@ return [
     | To get a password, visit: https://cibweb.dz/fr/
     |
     */
+
     'password' => env('SATIM_PASSWORD'),
 
     /*
@@ -44,6 +47,7 @@ return [
     | To get a terminal ID, visit: https://cibweb.dz/fr/
     |
     */
+
     'terminal' => env('SATIM_TERMINAL'),
 
     /*
@@ -55,6 +59,7 @@ return [
     | Possible values are: 'AR', 'EN', 'FR'. You can use the SatimLanguage enum
     |
     */
+
     'language' => env('SATIM_LANGUAGE', 'en'),
 
     /*
@@ -66,6 +71,7 @@ return [
     | Possible values are: 'EUR', 'DZD', 'USD'. You can use the SatimCurrency enum
     |
     */
+
     'currency' => env('SATIM_CURRENCY', 'DZD'),
 
     /*
@@ -81,6 +87,7 @@ return [
     | - "timeout": The timeout used in the SATIM API requests
     |
     */
+
     'http_options' => [
         'verify' => env('SATIM_HTTP_VERIFY_SSL', true),
         'allow_redirects' => env('SATIM_HTTP_ALLOW_REDIRECTS', false),
@@ -99,6 +106,7 @@ return [
     | - "sleeptime": The delay (in milliseconds) between each retry attempt.
     |
     */
+
     'http_client' => [
         'retry' => env('SATIM_HTTP_CLIENT_RETRY', 3),
         'sleeptime' => env('SATIM_HTTP_CLIENT_SLEEPTIME', 300),

@@ -2,6 +2,9 @@
 
 All notable changes to `laravel-satim` will be documented in this file
 
+## 1.1.3 - 2026-12-25
+- Updated confirm endpoint and cleaned up docblocks
+
 ## 1.1.2 - 2026-04-14
 
 - added support for Laravel 13
