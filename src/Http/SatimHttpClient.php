@@ -21,7 +21,7 @@ class SatimHttpClient
 
             $response = Http::withOptions($this->options())
                 ->when($retry > 0, fn ($http) => $http->retry($retry, $sleeptime))
-                ->get($this->getEndpoint($endpoint), $data);
+                ->post($this->getEndpoint($endpoint), $data);
 
             if ($response->successful() === false) {
                 throw new SatimApiServerException("Server Error: {$response->reason()} ({$response->status()}).");
