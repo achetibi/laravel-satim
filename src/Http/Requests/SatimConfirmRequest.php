@@ -40,7 +40,7 @@ final class SatimConfirmRequest extends AbstractSatimRequest implements SatimReq
         return [
             'userName' => $this->userName(),
             'password' => $this->password(),
-            'orderId' => $this->orderId,
+            'mdOrder' => $this->orderId,
             'language' => $this->language,
         ];
     }
@@ -60,7 +60,7 @@ final class SatimConfirmRequest extends AbstractSatimRequest implements SatimReq
         $validator = Validator::make($this->toArray(), [
             'userName' => ['required', 'string', 'max:30'],
             'password' => ['required', 'string', 'max:30'],
-            'orderId' => ['required', 'string', 'max:20'],
+            'mdOrder' => ['required', 'string', 'max:20'],
             'language' => ['nullable', Rule::enum(SatimLanguage::class)],
         ]);
 
